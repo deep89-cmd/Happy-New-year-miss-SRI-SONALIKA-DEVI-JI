@@ -1,0 +1,739 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180f24">
+<title>For Sonalika Ji ❤️ Happy New Year 2027</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;color:#fff4f0;
+ font-family:Georgia,serif;line-height:1.85;
+ background:radial-gradient(ellipse at top,#593047,transparent 45%),
+ linear-gradient(145deg,#160e20,#29172f,#160e20);
+ overflow-x:hidden;
+}
+body:before{
+ content:"";position:fixed;inset:0;pointer-events:none;
+ background-image:radial-gradient(#fff 1px,transparent 1px);
+ background-size:35px 35px;opacity:.15;z-index:-1;
+}
+.hero{
+ min-height:100vh;display:grid;place-items:center;
+ text-align:center;padding:50px 20px;
+}
+.hero-inner{max-width:850px}
+.eyebrow,.tag{
+ color:#f3d49a;font:11px Arial;
+ letter-spacing:4px;text-transform:uppercase;
+}
+h1{
+ font-size:clamp(3rem,10vw,6.5rem);
+ line-height:1.1;color:#ffe0eb;
+ text-shadow:0 0 35px #ff9fbe66;
+}
+h1 span{
+ display:block;font-size:.34em;
+ color:#f3d49a;letter-spacing:5px;margin-top:22px;
+}
+.hero p{color:#e7cbd8;font-size:18px}
+.btn{
+ background:linear-gradient(135deg,#b84e7b,#70417f);
+ border:1px solid #ffd0df;color:white;
+ padding:14px 24px;border-radius:40px;
+ cursor:pointer;font-size:15px;margin:10px;
+}
+nav{
+ position:sticky;top:0;z-index:20;
+ background:#160e20ed;backdrop-filter:blur(12px);
+ border-block:1px solid #ffffff22;
+}
+.nav{
+ display:flex;overflow-x:auto;gap:8px;
+ padding:12px;justify-content:center;
+}
+.nav a{
+ color:#ffe0eb;text-decoration:none;
+ white-space:nowrap;font:12px Arial;
+ padding:8px 12px;border-radius:30px;
+}
+.nav a:hover{background:#ffffff20}
+.wrap{width:min(1050px,92%);margin:auto}
+section{padding:65px 0;scroll-margin-top:65px}
+.heading{
+ text-align:center;color:#ffe0eb;
+ font-size:clamp(2rem,5vw,3.2rem);
+ line-height:1.3;margin:15px 0;
+}
+.intro{text-align:center;color:#dfc6d4}
+.card{
+ background:linear-gradient(145deg,#ffffff15,#ffffff07);
+ border:1px solid #ffffff22;
+ border-radius:23px;padding:25px;
+ margin:18px 0;box-shadow:0 15px 40px #0003;
+}
+.card p{margin-bottom:17px}
+.signature{text-align:right;color:#f3d49a;font-style:italic}
+.poem{
+ color:#ffb9d0;font-style:italic;
+ border-left:2px solid #ff9fbe;padding-left:15px;
+}
+.grid,.photos{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:18px;
+}
+.dream{min-height:200px}
+.dream h3,.photo h3{color:#ffb9d0}
+.dream .emoji{font-size:35px}
+.dream p{color:#e4cbd8}
+.photo{padding:0;overflow:hidden}
+.photo img{
+ width:100%;height:330px;object-fit:cover;
+ display:block;background:#38233d;
+}
+.photo-text{padding:22px}
+.prayer{
+ background:linear-gradient(135deg,#50382e88,#251b31);
+ border:1px solid #e8c98c55;
+ border-radius:22px;padding:25px;margin:18px 0;
+}
+.prayer h3{color:#f3d49a}
+.messages{display:grid;gap:14px}
+.message{
+ background:#ffffff0c;border:1px solid #ffffff22;
+ border-radius:18px;padding:20px;
+}
+.message small{
+ display:block;color:#f3d49a;
+ font:11px Arial;letter-spacing:2px;
+ margin-bottom:8px;
+}
+.quote{
+ text-align:center;color:#ffe0eb;
+ font-size:20px;font-style:italic;padding:35px 10px;
+}
+.footer{text-align:center;padding:65px 15px;color:#dfc6d4}
+.footer strong{color:#ffb9d0}
+.heart{color:#ff82ad;animation:pulse 1.3s infinite}
+.float{
+ position:fixed;bottom:-30px;pointer-events:none;
+ animation:rise linear forwards;z-index:30;
+}
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+@keyframes pulse{50%{transform:scale(1.3)}}
+@media(max-width:700px){
+ .grid,.photos{grid-template-columns:1fr}
+ .nav{justify-content:flex-start}
+ .photo img{height:310px}
+ section{padding:48px 0}
+}
+</style>
+</head>
+
+<body>
+
+<audio id="song" loop preload="metadata">
+ <source src="assets/maula-mere-maula.mp3" type="audio/mpeg">
+</audio>
+
+<header class="hero" id="home">
+<div class="hero-inner">
+<div class="eyebrow">A little universe made with warmth</div>
+
+<h1>
+Sonalika Ji
+<span>HAPPY NEW YEAR 2027</span>
+</h1>
+
+<p>
+Ek naye saal ki pehli roshni... aur us roshni ke saath
+aapke liye kuch dil se nikli hui duayein
+tareefein aur chhoti-chhoti khwahishein.
+</p>
+
+<button class="btn" onclick="playSong()">
+Please yahan tap karein Devi Ji ✨
+</button>
+
+<p id="musicStatus" style="font-size:12px">
+Aapke liye ek special song bhi hai...
+</p>
+
+<p>A little surprise just for you ♡</p>
+</div>
+</header>
+
+<nav>
+<div class="nav">
+<a href="#letter">Dil ki baat</a>
+<a href="#research">Researcher Ji</a>
+<a href="#dreams">Aapke dreams</a>
+<a href="#photos">Tasveerein</a>
+<a href="#prayers">Duaayein</a>
+<a href="#wishes">Special messages</a>
+</div>
+</nav>
+
+<main class="wrap">
+
+<section id="letter">
+<div class="tag">A note from my heart</div>
+<h2 class="heading">Sabse pehle... aapke naam ek chhoti si baat</h2>
+
+<div class="card">
+<p>Namaste Sonalika ji... ❤️</p>
+
+<p>
+Naye saal 2027 ki aapko dil se bahut-bahut shubhkaamnayein.
+Main chahta hoon ki is saal ki har subah aapke liye ek nayi
+umeed lekar aaye aur har raat aapko ye ehsaas de ki aaj ka
+din bhi khoobsurat tha. Aapke chehre ki woh pyaari si
+muskurahat kabhi kam na ho.
+</p>
+
+<p>
+Hum abhi ek doosre ko jaan hi rahe hain... aur mujhe ye safar
+achha lag raha hai. Main nahi jaanta ki waqt humein aage kis
+mod tak lekar jayega lekin itna zaroor jaanta hoon ki main
+is dosti ko izzat sachchai aur apni taraf se poori sincerity
+ke saath nibhana chahta hoon.
+</p>
+
+<p>
+Aap dheere-dheere meri nazron mein special hoti ja rahi hain.
+Aapki baaton mein ek alag si warmth hai aur aapki smile mein
+woh baat hai jo bina kisi wajah ke bhi kisi ka din achha
+kar sakti hai. Sach kahun toh main aapko hamesha muskurate
+hue dekhna chahta hoon.
+</p>
+
+<p>
+Aapki aankhon mein ek narmi hai aur aapki muskurahat mein
+ek alag si roshni. Aap jab hansti hain toh aisa lagta hai
+jaise din ki saari thakaan kuch pal ke liye door ho gayi ho.
+Aapki simplicity aur aapka baat karne ka andaaz aapko
+aur bhi pyaara banata hai.
+</p>
+
+<p>
+Ek baat aur... apna khayal rakhna koi optional subject
+nahi hai Professor ji. Research ke saath khana paani neend
+aur thoda sa aaram bhi zaroori hai. Aap duniya ke patients
+ki quality of life par research kar rahi hain toh apni
+quality of life ka bhi dhyan rakhiye na Researcher ji. 😊
+</p>
+
+<p class="signature">
+Aapki muskurahat ke liye ek sincere wish... ♡
+</p>
+</div>
+</section>
+
+<section id="research">
+<div class="tag">For the brilliant mind</div>
+<h2 class="heading">Researcher Ji... aap par proud feel hota hai</h2>
+
+<p class="intro">
+Aapka kaam sirf papers aur research tak limited nahi hai.
+Iske peeche insaanon ki zindagi ko samajhne aur behtar
+banane ki ek khoobsurat koshish hai.
+</p>
+
+<div class="card">
+<p>
+Devika ji biomedical research aur haematology jaise
+demanding field mein kaam karna aasaan nahi hota.
+Cancer patients ki medications ke baad quality of life
+ko samajhna kitna meaningful topic hai.
+Treatment ke baad patient sirf medically kaisa hai
+ye hi nahi... woh emotionally physically aur daily life
+mein kaisa mehsoos karta hai ye samajhna bhi bahut
+zaroori hai.
+</p>
+
+<p>
+Aur sickle cell anaemia aur beta thalassemia jaise
+blood-related disorders ke treatments ke side effects
+par aapka doosra paper... isse pata chalta hai ki aap
+kitne important aur sensitive subject par mehnat kar
+rahi hain. Aapki research kisi patient kisi family
+aur future healthcare ke liye valuable contribution
+ban sakti hai.
+</p>
+
+<p>
+PhD abroad ki taiyari bhi chal rahi hai... toh meri
+taraf se aapko ek hi baat: apne aap par bharosa rakhiye.
+Kabhi paper ka result expected na aaye kabhi deadline
+pressure de... toh yaad rakhiye ki bade sapne patience
+aur consistency maangte hain.
+</p>
+
+<p>
+Main dil se chahta hoon ki aapko ek achhi university
+supportive guide aur woh research environment mile
+jahan aapki mehnat ko pehchaan mile.
+</p>
+
+<p>
+Professor ji apni achievements ko kabhi chhota mat
+samajhna. Aap jitni mehnat kar rahi hain uski bahut value hai.
+Jab PhD ka admission letter aaye na toh sabse pehle
+khud ko ek big smile dena.
+</p>
+
+<p class="poem">
+Ilm ki raahon mein roshni aapke saath chale...<br>
+Har mushkil ke baad ek naya raasta khule...<br>
+Aapke khwaabon ko manzil milti rahe...<br>
+Aur aapki mehnat ek din misaal bane...
+</p>
+</div>
+</section>
+
+<section id="dreams">
+<div class="tag">Your beautiful dreams</div>
+<h2 class="heading">Aapki wishlist... aur meri dil se dua</h2>
+
+<p class="intro">
+Aapne jo sapne bataye the unmein se har ek apni jagah
+bahut khoobsurat hai.
+</p>
+
+<div class="grid">
+
+<div class="card dream">
+<div class="emoji">📷</div>
+<h3>Wildlife Photography</h3>
+<p>
+Ek din aap jungle ki khamoshi mein apne camera se kisi
+khoobsurat parinde deer ya wild animal ka perfect moment
+capture karein. Aapki gallery nature ki kahaniyon se bhar jaaye.
+</p>
+</div>
+
+<div class="card dream">
+<div class="emoji">🇮🇹</div>
+<h3>Italy ki khoobsurat duniya</h3>
+<p>
+Italy ke beautiful streets architecture art cafes aur sunset.
+Aap wahan jaayein har jagah explore karein aur apni favourite
+memories lekar lautain.
+</p>
+</div>
+
+<div class="card dream">
+<div class="emoji">🌍</div>
+<h3>Travel all over the world</h3>
+<p>
+Alag-alag countries cultures languages mountains beaches
+aur naye log. Aapki travel diary duniya ke rangon se bhar jaaye.
+</p>
+</div>
+
+<div class="card dream">
+<div class="emoji">🪂</div>
+<h3>Sky Diving</h3>
+<p>
+Aasman se duniya ko dekhne ka woh thrilling experience.
+Proper training aur safety ke saath aap apna ye adventure
+dream poora karein.
+</p>
+</div>
+
+<div class="card dream">
+<div class="emoji">🤿</div>
+<h3>Underwater Adventures</h3>
+<p>
+Scuba diving colourful fishes coral reefs aur samundar ki
+ek alag duniya. Aap underwater world ko explore karein
+aur magical memories banayein.
+</p>
+</div>
+
+<div class="card dream">
+<div class="emoji">🏡</div>
+<h3>Apna pyaara sa ghar</h3>
+<p>
+Ek aisa ghar jahan sukoon ho favourite books hon plants hon
+handmade art ho aur har kone mein aapki personality ki
+ek chhoti si jhalak ho.
+</p>
+</div>
+
+<div class="card dream">
+<div class="emoji">🚗</div>
+<h3>Driving aur naye skills</h3>
+<p>
+Driving photography techniques art ya koi adventure skill.
+Aap har baar apne comfort zone se ek kadam aage badhein.
+</p>
+</div>
+
+<div class="card dream">
+<div class="emoji">🌸</div>
+<h3>Paper Art aur Creativity</h3>
+<p>
+Paper flowers handmade creations aur beautiful crafts.
+Aapke haathon se banaye hue har phool mein aapki creativity
+ki ek jhalak ho.
+</p>
+</div>
+
+</div>
+
+<div class="quote">
+Aapki zindagi sirf responsibilities se nahi...
+khoobsurat experiences sukoon aur bepanah khushiyon
+se bhi bhari ho. ❤️
+</div>
+</section>
+
+<section id="photos">
+<div class="tag">Four little appreciations</div>
+<h2 class="heading">Aapki chaar tasveerein... chaar alag kahaniyan</h2>
+
+<p class="intro">
+Har photo ke saath ek alag tareef aur ek chhoti si shayari.
+</p>
+
+<div class="photos">
+
+<div class="card photo">
+<img src="images/sonalika-1.jpg" alt="Sonalika photo 1">
+<div class="photo-text">
+<h3>1. Aankhon ka kajal aur woh muskurahat</h3>
+<p>
+Devi ji aapki aankhon mein ek alag hi softness hai.
+Aur jab un aankhon ke saath kajal ho aur chehre par
+woh pyaari si smile... toh sach mein nazar kuch pal
+ke liye wahin ruk jaati hai. Aapki muskurahat aapke
+chehre ko aur bhi roshan kar deti hai.
+</p>
+<p class="poem">
+Kajal ki lakeeron mein ek khwaab sa dikhta hai...<br>
+Aap muskurayein toh har mausam haseen lagta hai...
+</p>
+</div>
+</div>
+
+<div class="card photo">
+<img src="images/sonalika-2.jpg" alt="Sonalika photo 2">
+<div class="photo-text">
+<h3>2. Jhuki palkein aur chup si muskurahat</h3>
+<p>
+Is andaaz mein toh aap aur bhi pyaari lagti hain.
+Palkein halki si jhuki hui hothon par ek chhoti si
+muskurahat... jaise aap apne hi khayaalon mein
+koi khoobsurat baat soch rahi hon.
+</p>
+<p class="poem">
+Jhuki nazron mein haya ka ek jahaan rehta hai...<br>
+Honthon ki halki hansi mein sukoon sa rehta hai...
+</p>
+</div>
+</div>
+
+<div class="card photo">
+<img src="images/sonalika-3.jpg" alt="Sonalika photo 3">
+<div class="photo-text">
+<h3>3. Woh jhuki nigaahein</h3>
+<p>
+Researcher ji aapki jhuki hui nigaahein aur woh
+pyaari si smile... bas kya kahun. Aapki aankhon
+mein ek narmi hai aur aapke chehre par ek aisi
+saadgi jo dil ko achhi lagti hai.
+</p>
+<p class="poem">
+Ek pal ko jo aap jhuki nazron se dekh lein...<br>
+Woh pal apni yaadon mein umr bhar ke liye rakh le...
+</p>
+</div>
+</div>
+
+<div class="card photo">
+<img src="images/sonalika-4.jpg" alt="Sonalika photo 4">
+<div class="photo-text">
+<h3>4. Khuli zulfein glasses aur natural beauty</h3>
+<p>
+Ye wala andaaz toh kamaal hai. Khuli zulfein chashma
+woh masoom sa expression aur bina zyada makeup ke
+itni pyaari simplicity. Aapke nakhre bhi cute hain
+aur aapki adaayein bhi. Aapka natural look hi
+aapki sabse khoobsurat baat hai.
+</p>
+<p class="poem">
+Na zevar ki zaroorat na sajawat ka sawaal...<br>
+Aapki saadgi hi rakhti hai apna kamaal...
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="prayers">
+<div class="tag">Dua from the heart</div>
+<h2 class="heading">Aapke liye kuch pyaari si prarthnayein</h2>
+
+<div class="prayer">
+<h3>🦚 Shri Krishna ji se prarthana</h3>
+<p>
+Hey Shri Krishna ji Sonalika ji ke jeevan mein hamesha
+prem shanti aur khushiyan banaye rakhna. Unke mann ko
+himmat dena unki mehnat ko safalta dena aur jab kabhi
+woh pareshaan hon toh unhe sahi raasta dikhana.
+Unke har sachche sapne ko poora hone ka avsar dena.
+Unki muskurahat hamesha salamat rakhna.
+</p>
+</div>
+
+<div class="prayer">
+<h3>🔱 Bholenath ji se prarthana</h3>
+<p>
+Hey Mahadev unke sar par apna aashirwad banaye rakhna.
+Unhe achhi sehat hausla aur sukoon dena. Unki PhD ki
+raah aasaan karna unhe achhe log aur achhe opportunities
+milna. Unke parivaar ko khush aur swasth rakhna.
+Har Har Mahadev.
+</p>
+</div>
+
+<div class="prayer">
+<h3>🌷 Aapke liye ek dil se nikli dua</h3>
+<p>
+May this year bring you meaningful research a wonderful
+PhD opportunity beautiful travels safe adventures
+a peaceful home and countless reasons to smile.
+Aapko woh sab mile jiske liye aap dil se mehnat kar rahi hain.
+</p>
+</div>
+</section>
+
+<section id="wishes">
+<div class="tag">A few more things</div>
+<h2 class="heading">Aur haan... kuch baatein aur bhi hain</h2>
+
+<div class="messages">
+
+<div class="message">
+<small>Professor Ji</small>
+<p>
+Aapke research papers jaldi complete hon revisions
+manageable hon aur PhD applications mein aapko achhi
+news mile. Bas apni mehnat par bharosa rakhiye.
+Aap kar sakti hain!
+</p>
+</div>
+
+<div class="message">
+<small>Researcher Ji</small>
+<p>
+Patients ki quality of life par kaam karte hue kabhi
+apni quality of life compromise mat kar dena.
+Time par khana hydration proper rest aur chhoti breaks
+ye sab bhi aapki success ka hissa hain.
+</p>
+</div>
+
+<div class="message">
+<small>Devika Ji</small>
+<p>
+Italy ki kisi khoobsurat gali mein ek din aap coffee
+lekar walk kar rahi hon... aas-paas beautiful buildings
+hon aur aapke camera mein ek se badhkar ek pictures.
+Ek din ye dream zaroor poora ho.
+</p>
+</div>
+
+<div class="message">
+<small>Devi Ji</small>
+<p>
+Aap wildlife photography shuru karein toh patience
+bhi chahiye aur observation bhi. Waise researcher
+hone ke naate observation toh aapki strong hogi hi...
+bas animals ko bhi apni research ka subject mat
+bana dijiyega. 😄
+</p>
+</div>
+
+<div class="message">
+<small>Ladai ki Dukaan</small>
+<p>
+Kabhi-kabhi agar aap gussa ho jaayein toh pehle
+reason bata dena... main samajhne ki koshish karunga.
+Lekin bina wajah gussa hui toh aapko pyaar se
+Gusse ki Dukaan kehne ka haq toh banta hai na? 😄
+</p>
+</div>
+
+<div class="message">
+<small>Paper Craft Artist</small>
+<p>
+Aap jo paper se flowers aur alag-alag art banati
+hain na... mujhe lagta hai aapke haathon mein
+creativity ke saath patience bhi hai. Kabhi apni
+handmade creations ki photos zaroor dikhaiyega.
+</p>
+</div>
+
+<div class="message">
+<small>A little honest thought</small>
+<p>
+Main ye promise nahi karunga ki har din perfect hoga.
+Lekin itna zaroor keh sakta hoon ki main aapki baat
+sunne aapko samajhne aur apni taraf se respect aur
+honesty dene ki koshish karunga.
+</p>
+</div>
+
+<div class="message">
+<small>One more smile please</small>
+<p>
+Aapko har waqt strong rehne ki zaroorat nahi.
+Kabhi thak jaayein toh rest karna kabhi mann udaas
+ho toh apne kisi apne se baat karna. Aap sirf
+apne goals nahi hain... aap khud bhi bahut important hain.
+</p>
+</div>
+
+<div class="message">
+<small>For your future</small>
+<p>
+PhD abroad ho Italy ki trip ho wildlife photography
+ho ya apna ghar... main dil se chahta hoon ki aap
+apne har sapne ke kareeb pahunchein. Agar kabhi
+meri help se aapka koi kaam aasaan ho sake toh
+main khushi se koshish karunga.
+</p>
+</div>
+
+<div class="message">
+<small>Thodi si flirting</small>
+<p>
+Professor ji ek baat bataun... aap itni research
+karti hain lekin meri ek research abhi tak incomplete
+hai: aapki smile ka secret kya hai? Kyunki jab bhi
+aap muskurati hain toh mera mood automatically
+achha ho jaata hai. 😉
+</p>
+</div>
+
+<div class="message">
+<small>Take care Devi Ji</small>
+<p>
+Busy schedule mein meals skip mat kariyega.
+Paani peeti rahiye aur neend poori kijiye.
+Aapke sapne important hain lekin un sapnon ko
+poora karne wali aapki sehat usse bhi zyada important hai.
+</p>
+</div>
+
+</div>
+
+<div class="quote">
+Aapki aankhon mein khwaab kam na hon...
+aur un khwaabon tak pahunchne ka hausla
+kabhi kam na ho. ❤️
+</div>
+</section>
+
+<section>
+<div class="card" style="text-align:center">
+<div class="tag">Before you go</div>
+<h2 class="heading">Ek chhoti si baat yaad rakhiyega</h2>
+
+<p>
+Sonalika ji main nahi jaanta ki humari baat-cheet
+aage kitni door tak jaayegi. Lekin main chahta hoon
+ki jab bhi hum baat karein toh usmein respect ho
+honesty ho aur ek doosre ke liye achhi feelings hon.
+Main apni taraf se hundred percent genuine rehne
+ki koshish karunga.
+</p>
+
+<p>
+Aapki life mein agar kabhi main kisi chhoti ya badi
+cheez mein support kar sakun toh mujhe khushi hogi...
+lekin aapke sapne aapke hain aur unhe poora karne
+ka credit hamesha aapki mehnat ko hi milega.
+</p>
+
+<p class="poem">
+Khuda kare har subah aapke liye khushkhabri laaye...<br>
+Har shaam aapke dil ko sukoon de jaaye...<br>
+Jo khwaab dekhe hain aapne khuli aankhon se...<br>
+2027 unhe haqeeqat ke kareeb le aaye...
+</p>
+
+<h2 style="color:#f3d49a">
+Happy New Year Sonalika Ji!
+<span class="heart">♥</span>
+</h2>
+
+<p>Keep smiling, keep shining and keep becoming everything you dream of.</p>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div style="font-size:35px">🌷 ✨ 🦋</div>
+<p>Made with warmth respect and a little extra admiration.</p>
+<strong>For Sonalika Ji — 2027</strong>
+<p>Aapki muskurahat bani rahe... bas yahi dua hai. ♡</p>
+</footer>
+
+<script>
+const audio=document.getElementById("song");
+const button=document.getElementById("play");
+const statusText=document.getElementById("musicStatus");
+let playing=false;
+
+async function playSong(){
+ if(!playing){
+  try{
+   await audio.play();
+   playing=true;
+   button.innerText="Music pause karein ♡";
+   statusText.innerText="Aapke liye... Maula Mere Maula ♫";
+   flowers();
+  }catch(e){
+   statusText.innerText=
+   "Song nahi mila. assets folder mein MP3 upload karein.";
+  }
+ }else if(audio.paused){
+  try{await audio.play();button.innerText="Music pause karein ♡";}
+  catch(e){}
+ }else{
+  audio.pause();
+  button.innerText="Music play karein ♡";
+ }
+}
+
+function flowers(){
+ const icons=["🌸","🌷","✨","💗","🦋"];
+ for(let i=0;i<20;i++){
+  setTimeout(()=>{
+   const el=document.createElement("span");
+   el.className="float";
+   el.innerText=icons[Math.floor(Math.random()*icons.length)];
+   el.style.left=Math.random()*95+"vw";
+   el.style.fontSize=20+Math.random()*20+"px";
+   el.style.animationDuration=5+Math.random()*5+"s";
+   document.body.appendChild(el);
+   setTimeout(()=>el.remove(),11000);
+  },i*150);
+ }
+}
+</script>
+
+</body>
+</html>
